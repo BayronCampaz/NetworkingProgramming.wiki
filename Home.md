@@ -8,6 +8,7 @@ Una red es un conjunto de computadoras y otros dispositivos geográficamente dis
 
 ## Clasificación de las redes
 Teniendo en cuenta  la distancia geográfica de los nodos las redes se pueden clasificar por:
+
 **Redes de Área Local (LAN)**
 
 **Redes de Área Amplia (WAN)**
@@ -16,9 +17,18 @@ Teniendo en cuenta  la distancia geográfica de los nodos las redes se pueden cl
 
 ## Topologia
 Es la forma de configurar la red
-## Host
-Computador completamente funcional conectado a una red
-## Direccion
+## Estructura de red
+
+**Host**: Computador completamente funcional conectado a una red
+
+**Subred de Comunicaciones**: Interconecta los hosts transportando mensajes entre ellos.
+## Topologías
+Existen tres tipos de topologías básicas:
+
+**Topología de Bus**: Es el método mas común y sencillo de red. Un solo cable llamado linea principal conecta todos los equipos a una linea de comunicaciones.
+
+
+## Dirección
 Es una secuencia de bits único de cada dispositivo conectado a la red
 ## Protocolo
 Un protocolo es el conjunto de reglas que rigen el intercambio de información a través de una red de computadoras.
