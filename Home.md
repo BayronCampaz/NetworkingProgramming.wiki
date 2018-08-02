@@ -27,6 +27,10 @@ Existen tres tipos de topologías básicas:
 
 **Topología de Bus**: Es el método mas común y sencillo de red. Un solo cable llamado linea principal conecta todos los equipos a una linea de comunicaciones.
 
+**Topología de estrella**: Los equipos se conectan mediante segmentos de cable a un componente central llamado concentrador que hace las veces de conmutador. Las señales se trasmiten desde el equipo que las envía, pasando por el concentrador hasta el equipo de destino.
+
+**Topología de anillo**: Los equipos se conectan formando un circulo de cable. Los mensajes se mueven en una misma dirección y pasa por todos los equipos.
+
 
 ## Dirección
 Es una secuencia de bits único de cada dispositivo conectado a la red
