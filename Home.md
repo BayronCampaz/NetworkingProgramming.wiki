@@ -35,10 +35,30 @@ Existen tres tipos de topologías básicas:
 Como ejemplos tenemos los computadores, las impresoras, concentradores, etc...
 ## Enlaces
 Generalmente son cables, o señales de radio que van de un nodo a otro.
-## ## Clasificación de las redes según su funcionamiento
+## ## Clasificación de las redes según su funcionamiento.
+**Redes punto a punto**: 
+
+* Todos los equipos son semejantes (Ninguno funciona como un servidor especializado)
+* No existe administrador de los recursos que se comparten en la red.
+* Cada usuario es administrador de su propio equipo.
+
+Este tipo de redes resulta adecuada cuando:
+
+* Hay menos de 10 usuarios.
+* Todos los usuarios están ubicados en la misma área.
+* La seguridad no es un problema.
+* No se espera un crecimiento muy grande de la organización.
+
+**Redes basadas en servidor**:
+
+*Se caracterizar por que puede ser centralizada, controlada y fácil de administrar.
+*La seguridad puede proporcionarse por un administrador.
+*Es mas fácil hacer copias de seguridad.
+*Soporta miles de usuarios.
+
 
 ## Dirección
-Es una secuencia de bits único de cada dispositivo conectado a la red
+Es una secuencia de bits único de cada dispositivo conectado a la red.
 ## Protocolo
 Un protocolo es el conjunto de reglas que rigen el intercambio de información a través de una red de computadoras.
 
