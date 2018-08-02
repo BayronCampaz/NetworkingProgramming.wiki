@@ -58,7 +58,17 @@ Este tipo de redes resulta adecuada cuando:
 
 ## Interredes (Internetworking)
 Es un sistema de comunicación entre redes de forma que se oculte los protocolos y las tecnologías que se usan para enlazar cada una de las redes individuales.
-[OSI](https://es.wikipedia.org/wiki/Modelo_OSI)
+## Redes basadas en niveles
+El intercambio de datos entre dos equipos es muy complejo por ende se puede dividir en tareas distintas como:
+* Reconocer los datos.
+* Dividir los datos en fragmentos manejables.
+* Agregar información a cada fragmento de datos para determinar su ubicación e identificar el receptor.
+* Agregar información para la comprobación de errores.
+* Poner los datos sobre la red y enviarlos.
+## Modelo de referencia
+Es una visión o esquema que permite definir el alcance y la arquitectura de un sistema, es decir es una herramienta conceptual que ayuda a entender la estructura y  los mecanismos de un sistema. El mas utilizado es el [OSI](https://es.wikipedia.org/wiki/Modelo_OSI)
+
+
 ## Dirección
 Es una secuencia de bits único de cada dispositivo conectado a la red.
 ## Protocolo
