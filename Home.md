@@ -33,6 +33,7 @@ Existen tres tipos de topologías básicas:
 
 ## Nodos 
 Como ejemplos tenemos los computadores, las impresoras, concentradores, etc...
+
 ## Enlaces
 Generalmente son cables, o señales de radio que van de un nodo a otro.
 ## Clasificación de las redes según su funcionamiento.
@@ -58,6 +59,7 @@ Este tipo de redes resulta adecuada cuando:
 
 ## Interredes (Internetworking)
 Es un sistema de comunicación entre redes de forma que se oculte los protocolos y las tecnologías que se usan para enlazar cada una de las redes individuales.
+
 ## Redes basadas en niveles
 El intercambio de datos entre dos equipos es muy complejo por ende se puede dividir en tareas distintas como:
 * Reconocer los datos.
@@ -65,12 +67,21 @@ El intercambio de datos entre dos equipos es muy complejo por ende se puede divi
 * Agregar información a cada fragmento de datos para determinar su ubicación e identificar el receptor.
 * Agregar información para la comprobación de errores.
 * Poner los datos sobre la red y enviarlos.
+
 ## Modelo de referencia
 Es una visión o esquema que permite definir el alcance y la arquitectura de un sistema, es decir es una herramienta conceptual que ayuda a entender la estructura y  los mecanismos de un sistema. El mas utilizado es el [OSI](https://es.wikipedia.org/wiki/Modelo_OSI)
 
+## Protocolo
+Un protocolo es el conjunto de reglas que rigen el intercambio de información a través de una red de computadoras.
+
+Entre las caracteristicas que se deben tener en cuenta al pensar en protocolos es que
+* Existen muchos protocolos.
+* Algunos protocolos funcionan en varios niveles OSI.
+* Varios protocolos pueden funcionar juntos en lo que se conoce como una pila o conjunto de protocolos.
 
 ## Dirección
 Es una secuencia de bits único de cada dispositivo conectado a la red.
-## Protocolo
-Un protocolo es el conjunto de reglas que rigen el intercambio de información a través de una red de computadoras.
+
+## Puerto
+Es el valor que se usa, en el modelo de la capa de transporte, para distinguir entre las múltiples aplicaciones que se pueden conectar al mismo host, o puesto de trabajo.
 
