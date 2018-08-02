@@ -58,6 +58,7 @@ Este tipo de redes resulta adecuada cuando:
 
 ## Interredes (Internetworking)
 Es un sistema de comunicación entre redes de forma que se oculte los protocolos y las tecnologías que se usan para enlazar cada una de las redes individuales.
+[OSI](https://es.wikipedia.org/wiki/Modelo_OSI)
 ## Dirección
 Es una secuencia de bits único de cada dispositivo conectado a la red.
 ## Protocolo
