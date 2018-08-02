@@ -1,12 +1,12 @@
 # Redes y Comunicacion
 ## Red
 Una red es un conjunto de computadoras y otros dispositivos geográficamente dispersos que pueden enviar o recibir datos el uno del otro, aproximadamente en tiempo real.
-## Elementos de una red
-**Físicos**: nodos y enlaces
+## Elementos de una red.
+**Físicos**: nodos y enlaces.
 
-**Lógicos**: Control, configuración de la red, software básico de telecomunicaciones
+**Lógicos**: Control, configuración de la red, software básico de telecomunicaciones.
 
-## Clasificación de las redes según la distancia geográfica
+## Clasificación de las redes según la distancia geográfica.
 Se pueden clasificar por:
 
 **Redes de Área Local (LAN)**
@@ -35,7 +35,7 @@ Existen tres tipos de topologías básicas:
 Como ejemplos tenemos los computadores, las impresoras, concentradores, etc...
 ## Enlaces
 Generalmente son cables, o señales de radio que van de un nodo a otro.
-## ## Clasificación de las redes según su funcionamiento.
+## Clasificación de las redes según su funcionamiento.
 **Redes punto a punto**: 
 
 * Todos los equipos son semejantes (Ninguno funciona como un servidor especializado)
@@ -51,12 +51,13 @@ Este tipo de redes resulta adecuada cuando:
 
 **Redes basadas en servidor**:
 
-*Se caracterizar por que puede ser centralizada, controlada y fácil de administrar.
-*La seguridad puede proporcionarse por un administrador.
-*Es mas fácil hacer copias de seguridad.
-*Soporta miles de usuarios.
+* Se caracterizar por que puede ser centralizada, controlada y fácil de administrar.
+* La seguridad puede proporcionarse por un administrador.
+* Es mas fácil hacer copias de seguridad.
+* Soporta miles de usuarios.
 
-
+## Interredes (Internetworking)
+Es un sistema de comunicación entre redes de forma que se oculte los protocolos y las tecnologías que se usan para enlazar cada una de las redes individuales.
 ## Dirección
 Es una secuencia de bits único de cada dispositivo conectado a la red.
 ## Protocolo
