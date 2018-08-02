@@ -5,6 +5,11 @@ Una red es un conjunto de computadoras y otros dispositivos geográficamente dis
 **Físicos**: nodos y enlaces
 
 **Lógicos**: Control, configuración de la red, software básico de telecomunicaciones
+## Clasificación de las redes
+Teniendo en cuenta  la distancia geográfica de los nodos las redes se pueden clasificar por:
+**Redes de Área Local (LAN)**
+**Redes de Área Amplia (WAN)**
+**Redes Metropolitanas (MAN)**
 ## Host
 Computador completamente funcional conectado a una red
 ## Direccion
