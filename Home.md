@@ -6,8 +6,8 @@ Una red es un conjunto de computadoras y otros dispositivos geográficamente dis
 
 **Lógicos**: Control, configuración de la red, software básico de telecomunicaciones
 
-## Clasificación de las redes
-Teniendo en cuenta  la distancia geográfica de los nodos las redes se pueden clasificar por:
+## Clasificación de las redes según la distancia geográfica
+Se pueden clasificar por:
 
 **Redes de Área Local (LAN)**
 
@@ -35,6 +35,8 @@ Existen tres tipos de topologías básicas:
 Como ejemplos tenemos los computadores, las impresoras, concentradores, etc...
 ## Enlaces
 Generalmente son cables, o señales de radio que van de un nodo a otro.
+## ## Clasificación de las redes según su funcionamiento
+
 ## Dirección
 Es una secuencia de bits único de cada dispositivo conectado a la red
 ## Protocolo
