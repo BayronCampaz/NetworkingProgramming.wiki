@@ -31,7 +31,8 @@ Existen tres tipos de topologías básicas:
 
 **Topología de anillo**: Los equipos se conectan formando un circulo de cable. Los mensajes se mueven en una misma dirección y pasa por todos los equipos.
 
-
+## **Nodos**: como ejemplos tenemos los computadores, las impresoras, concentradores, etc...
+## **Enlaces**: generalmente son cables, o señales de radio que van de un nodo a otro.
 ## Dirección
 Es una secuencia de bits único de cada dispositivo conectado a la red
 ## Protocolo
