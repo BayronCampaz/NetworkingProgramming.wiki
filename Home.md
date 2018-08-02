@@ -1,6 +1,6 @@
 # Redes y Comunicacion
 ## Red
-Una red es un conjunto de computadoras y otros dispositivos que pueden enviar o recibir datos el uno del otro, aproximadamente en tiempo real.
+Una red es un conjunto de computadoras y otros dispositivos geográficamente dispersos que pueden enviar o recibir datos el uno del otro, aproximadamente en tiempo real.
 ## Host
 Computador completamente funcional conectado a una red
 ## Direccion
