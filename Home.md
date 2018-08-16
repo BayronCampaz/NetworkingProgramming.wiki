@@ -105,10 +105,37 @@ Es un servidor que hace las veces de intermediario en las peticiones de recursos
 * Direcciones Clase A (Prefijo /8): numero muy grande de hosts 001. a 126. Sus primer bit es 0
 * Direcciones Clase B (Prefijo /16) : redes medianas 128. a 191. Sus primeros bits son 10
 * Direcciones Clase C (Prefijo /24) : redes LAN pequeñas 192. a 223. Sus primeros bits son 110
-* Direcciones Clase D : Comunicaciones multicast Sus primeros bits son 110
+* Direcciones Clase D : Comunicaciones multicast 224. a 239 Sus primeros bits son 110
 * Direcciones Clase E : Fines experimentales Sus primeros bits son 1111
 
 ## Direcciones Classless
 Con este tipo de dirección pueden definirse diferentes longitudes para el prefijo de red
- 
 
+## Dirección de loopback
+Las implementaciones TCP/IP soportan una interfaz virtual llamada interfaz de loopback que pertenece a un bloque reservado de 127.0.0.0 y 127.255.255.255.254 a esta interfaz tambien se le asigna el nombre de localhost.
+
+## DNS: Domain Name System
+Fue inventado en 1984 y permite a los usuarios de red utilizar nombres jerárquicos sencillos para comunicarse con otros equipos en vez de usar sus direcciones IP. Un cliente DNS, envía peticiones a un servidor de nombres, el servidor de nombres devuelve la información solicitada, dirige la solicitud a otro servidor de nombre o devuelve un mensaje de error si la petición no pudo ser resuelta.
+
+## Domain Name Space
+Es la base de datos DNS y se caracteriza por tener una estructura tipo "árbol"(Padre e hijos).
+
+## Network Solutions
+Es la empresa que administra los dominios
+* .com
+* .net
+* .org
+* .gov
+* .edu
+* .mil
+Ademas de los dominios de paises
+
+## InetAddress
+**Factory Methods** : Las instancias de la clase InetAdress se realizan con estos métodos llamados "métodos de fabrica". Entre estos tenemos:
+
+* **static InetAddress getLocalHost() throws UnknownHostException**
+* **static InetAddress getByName() throws UnknownHostException**
+* **static InetAddress[] getAllByName() throws UnknownHostException**
+
+## Cluster de servidores
+Conjunto de servidores con propia dirección IP asociados a un mismo nombre DNS.
