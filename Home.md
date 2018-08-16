@@ -80,8 +80,35 @@ Entre las caracteristicas que se deben tener en cuenta al pensar en protocolos e
 * Varios protocolos pueden funcionar juntos en lo que se conoce como una pila o conjunto de protocolos.
 
 ## Dirección
-Es una secuencia de bits único de cada dispositivo conectado a la red.
+Es una secuencia de bits único de cada dispositivo conectado a la red. Se define mediante la identificación de la red y la identificación del host dentro de la misma.
+
 
 ## Puerto
 Es el valor que se usa, en el modelo de la capa de transporte, para distinguir entre las múltiples aplicaciones que se pueden conectar al mismo host, o puesto de trabajo.
+
+## Redes punto a punto
+Las redes punto a punto son aquellas en el canal de datos de comunicación es solo entre dos nodos, en los que uno cumple el papel de emisor y el otro de receptor según sea el caso.
+
+## Redes basadas en el servidor
+Son los tipos de redes mas usadas en redes, como su nombre lo indica es una red que se sustenta en un equipo "servidor" que es un equipo optimizado de manera que responda rápidamente a las peticiones de los dispositivos clientes.
+
+## Internet
+Es un conjunto de redes interconectadas que utilizan la familia de protocolos TCP/IP.
+
+## Firewall o cortafuegos
+Es un sistema de hardware o software que sirve para gestionar o bloquear el acceso de comunicación entre dos redes o dos dispositivos de una misma red.
+
+## Proxy Server
+Es un servidor que hace las veces de intermediario en las peticiones de recursos entre dispositivos.
+
+## Direcciones Classful
+* Direcciones Clase A (Prefijo /8): numero muy grande de hosts 001. a 126. Sus primer bit es 0
+* Direcciones Clase B (Prefijo /16) : redes medianas 128. a 191. Sus primeros bits son 10
+* Direcciones Clase C (Prefijo /24) : redes LAN pequeñas 192. a 223. Sus primeros bits son 110
+* Direcciones Clase D : Comunicaciones multicast Sus primeros bits son 110
+* Direcciones Clase E : Fines experimentales Sus primeros bits son 1111
+
+## Direcciones Classless
+Con este tipo de dirección pueden definirse diferentes longitudes para el prefijo de red
+ 
 
