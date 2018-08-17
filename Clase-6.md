@@ -41,4 +41,4 @@ Otra diferencia entre modelos radica en que el modelo OSI soporta comunicación 
 
 *El modelo TCP/IP no distingue entre la capa física y la de enlace de datos.
 
-![(https://www.google.com.co/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwioobL3jvXcAhXMUlAKHR99C5kQjRx6BAgBEAU&url=http%3A%2F%2Futilidadespc.net%2Ftabla-de-equivalencias-de-bytes%2F&psig=AOvVaw2459DGOOdb6uJLtIxGUN-9&ust=1534630677024826)]
+![https://www.google.com.co/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwioobL3jvXcAhXMUlAKHR99C5kQjRx6BAgBEAU&url=http%3A%2F%2Futilidadespc.net%2Ftabla-de-equivalencias-de-bytes%2F&psig=AOvVaw2459DGOOdb6uJLtIxGUN-9&ust=1534630677024826]
