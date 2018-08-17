@@ -17,6 +17,7 @@ Es un protocolo que provee conectividad de extremo a extremo especificando cómo
 * Enlace
 
 ## Comparación de los modelos de referencia OSI y TCP/IP
+![](https://erikrz.files.wordpress.com/2010/09/tcp_ip_osi.jpg)
 Hay tres conceptos básicos para el modelo OSI
 **Servicios**: Indica lo que hace la capa. Define su semántica
 
