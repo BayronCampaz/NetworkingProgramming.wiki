@@ -15,6 +15,14 @@ Servidores web
 
 ## Tipos de arquitecturas Cliente/Servidor
 
+### Arquitectura de dos niveles
 Los tres elementos básicos de una aplicación: Presentación (Cliente), Procesamiento (Cliente - Servidor) y Datos (Servidor) generalmente se dividen entre dos entidades software:
 * Código cliente de la Aplicación
 * Servidor de Base de Datos 
+Se usa normalmente para ambientes pequeños
+
+### Arquitectura de tres niveles
+Se introduce un agente entre el cliente y el servidor y se divide en tres capas:
+* Capa de presentacion
+* Capa de Funcionalidad
+* Capa de Lógica de Datos
