@@ -26,3 +26,9 @@ Se introduce un agente entre el cliente y el servidor y se divide en tres capas:
 * Capa de presentacion
 * Capa de Funcionalidad
 * Capa de Lógica de Datos
+El agente limita el numero de solicitudes simultaneas a un servidor, recolecta resultados y retorna respuesta al cliente.
+
+### Arquitectura de N-niveles
+Los servicios requeridos por el cliente se encuentran dispersos en varios servidores, generalmente el cliente hace una sola solicitud a un servidor y este hace lo propio con otro servidor.
+
+## Ventajas de cliente/servidor
