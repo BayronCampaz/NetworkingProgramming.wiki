@@ -65,3 +65,6 @@ Una aplicación crea un socket al especificar tres elementos:
 * El tipo de servicio (TCP ó UDP) utilizado por la aplicación 
 
 Normalmente, en las aplicaciones cliente/servidor se utilizan sockets a ambos lados de la comunicación.
+
+## Sockets en Java
+Java proporciona dos tipos de Sockets los de cliente ( clase Socket) y los de servidores (clase ServerSocket)
