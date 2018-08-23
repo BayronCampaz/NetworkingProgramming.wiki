@@ -63,3 +63,5 @@ Una aplicación crea un socket al especificar tres elementos:
 * La dirección IP
 * El puerto que la aplicación este utilizando
 * El tipo de servicio (TCP ó UDP) utilizado por la aplicación 
+
+Normalmente, en las aplicaciones cliente/servidor se utilizan sockets a ambos lados de la comunicación.
