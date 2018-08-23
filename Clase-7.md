@@ -32,3 +32,13 @@ El agente limita el numero de solicitudes simultaneas a un servidor, recolecta r
 Los servicios requeridos por el cliente se encuentran dispersos en varios servidores, generalmente el cliente hace una sola solicitud a un servidor y este hace lo propio con otro servidor.
 
 ## Ventajas de cliente/servidor
+* Sistema abierto: posibilidad de distribuir el procesamiento.
+* Heterogeneidad: acorde con las necesidades de los usuarios.
+* Interoperabilidad: sus componentes trabajan juntos
+* Escalabilidad: crecimiento o disminucion.
+* Adaptabilidad: puede incorporarse nueva tecnologia al sistema
+
+## Desventajas de cliente/servidor
+* Puede generar sistemas costosos de operar
+
+## Mecanismos involucrados en 
