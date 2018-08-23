@@ -41,4 +41,25 @@ Los servicios requeridos por el cliente se encuentran dispersos en varios servid
 ## Desventajas de cliente/servidor
 * Puede generar sistemas costosos de operar
 
-## Mecanismos involucrados en 
+## Mecanismos involucrados en la interacción cliente-servidor
+1. Debe conocerse la direccion IP.
+2. Debe poderse identificar a cual proceso en el equipo receptor va dirigido el mensaje.
+3. Se debe definir si se requiere una comunicacion confiable entre origen y destino.
+4. Si se va a utilizar un protocolo que requiera una comunicación continua y confiable, se debe establecer el canal de comunicaciones.
+5. Debe definirse si el servidor atiende a uno o a varios clientes.
+
+## Puerto
+Un puerto es un numero, entre 0 y 65.536, que permite identificar a un proceso en un computador.
+Solicitudes FTP(Puerto 21), Proceso Telnet (Puerto 23)
+
+Existen dos esquemas de asignacion de puertos:
+* **Asignación universal**: Se maneja un rango de números fijos asociados a los procesos mas utilizados.
+* **Asignación dinámica**:El emisor solicita al receptor que le asigne un numero de puerto por medio del cual se pueda establecer la comunicación deseada, el servidor decide por cual puerto se puede realizar la conexión.
+
+## Socket
+Es un "conector de red". Es el extremo de un enlace de comunicacion de dos-vias entre dos programas que se ejecutan en la red.
+
+Una aplicación crea un socket al especificar tres elementos: 
+* La dirección IP
+* El puerto que la aplicación este utilizando
+* El tipo de servicio (TCP ó UDP) utilizado por la aplicación 
