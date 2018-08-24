@@ -23,7 +23,13 @@ Una cinta Ultrium estándar puede guardar 800 gigabytes.
 El costo aproximado de enviar 800 Tb es de $5 000. Esto representa enviar un gigabyte por un poco más de medio centavo
 
 ## ## Par trenzados
-Un par trenzado consta de dos cables de cobre aislados, por lo general de 1 mm de grosor. Los cables están trenzados en forma helicoidal, justo igual que una molécula de ADN. Los pares trenzados se pueden usar para transmitir la información analógica o digital. El ancho de banda depende del grosor del cable y de la distancia que recorre, pero en muchos casos se pueden lograr varios megabits/seg durante pocos kilómetros.  Los enlaces que se pueden utilizar en ambas direcciones al mismo tiempo, como un camino con dos carriles, se llaman enlaces **full-dúplex**. En contraste, los enlaces que se pueden utilizar en cualquier dirección, pero sólo una a la vez, como una vía de ferrocarril de un solo sentido, se llaman enlaces **half-dúplex**. Hay una tercera categoría que consiste en enlaces que permiten tráfico sólo en una dirección, como una calle de un solo sentido. A éstos se les conoce como enlaces **simplex**. 
+Un par trenzado consta de dos cables de cobre aislados, por lo general de 1 mm de grosor. Los cables están trenzados en forma helicoidal, justo igual que una molécula de ADN. Los pares trenzados se pueden usar para transmitir la información analógica o digital. El ancho de banda depende del grosor del cable y de la distancia que recorre, pero en muchos casos se pueden lograr varios megabits/seg durante pocos kilómetros.  Los enlaces que se pueden utilizar en ambas direcciones al mismo tiempo, como un camino con dos carriles, se llaman enlaces **full-dúplex**. En contraste, los enlaces que se pueden utilizar en cualquier dirección, pero sólo una a la vez, como una vía de ferrocarril de un solo sentido, se llaman enlaces **half-dúplex**. Hay una tercera categoría que consiste en enlaces que permiten tráfico sólo en una dirección, como una calle de un solo sentido. A éstos se les conoce como enlaces **simplex**. A los tipos de cables hasta la categoría 6 se les conoce como **UTP (Par Trenzado sin Blindaje, del inglés Unshielded Twisted Pair)**
+
+## ## Cable Coaxial
+Este cable tiene mejor blindaje y mayor ancho de banda que los pares trenzados sin blindaje, por lo que puede abarcar mayores distancias a velocidades más altas. Un cable coaxial consiste en alambre de cobre rígido como núcleo, rodeado por un material aislante.
+
+
+
 
 ## ## La ADSL
 (Línea Asimétrica de Suscriptor Digital) que provee acceso a Internet a través de líneas telefónicas
