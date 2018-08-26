@@ -5,3 +5,4 @@ Sin embargo, es práctico enviar por lo menos 100 Mbps a través del cableado el
 ## Fibra Optica
 La fibra óptica es un medio de transmisión que consiste en un hilo muy fino de material transparente, (generalmente vidrio) por el que se envían pulsos de luz que representan los datos a transmitir. El haz de luz queda completamente confinado y se propaga por el interior de la fibra con un ángulo de reflexión por encima del ángulo límite de reflexión total, en función de la ley de Snell. La fuente de luz puede ser un láser o también diodo led.
 
+## Dispersión cromática
