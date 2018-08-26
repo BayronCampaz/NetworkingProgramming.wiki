@@ -31,9 +31,3 @@ Este cable tiene mejor blindaje y mayor ancho de banda que los pares trenzados s
 
 
 
-## ## La ADSL
-(Línea Asimétrica de Suscriptor Digital) que provee acceso a Internet a través de líneas telefónicas
-comunes, utiliza un ancho de banda de aproximadamente 1 MHz.
-
-
-
