@@ -37,6 +37,33 @@ La mayoría de las transmisiones utilizan una banda de frecuencia relativamente 
 
 * Por otro lado tenemos el **_espectro disperso de secuencia directa_**, la cual utiliza una secuencia de códigos para dispersar los datos sobre una banda de frecuencia ancha. Su uso comercial es muy popular como una forma espectralmente eficiente de permitir que múltiples señales compartan la misma banda de frecuencia. Estas señales pueden recibir distintos códigos, un método conocido como CDMA (Acceso Múltiple por División de Código) forma la base de las redes de **telefonía móvil 3G** y también se utiliza en sistemas **GPS** . Incluso con códigos distintos, el espectro disperso de secuencia directa (al igual que el espectro disperso de salto de frecuencia) puede tolerar la interferencia de banda estrecha y el desvanecimiento multitrayectoria, ya que sólo se pierde una fracción de la señal deseada. Se utiliza para desempeñar esta función en las redes LAN inalámbricas 802.11b anteriores.
 
+*Un tercer método de comunicación con una banda más ancha es la comunicación **_UWB (Banda Ultra-Ancha)_**. La UWB envía una serie de pulsos rápidos, los cuales varían sus posiciones para comunicar la información. Las transiciones rápidas conducen a una señal que se dispersa finamente sobre una banda de frecuencia muy amplia. UWB se define como señales que tienen un ancho de banda de por lo menos 500 MHz o de al menos 20% de la frecuencia central de su banda de frecuencia. Se utiliza en redes PAN inalámbricas que operan hasta a 1 Gbps, también se puede usar para tomar imágenes a través de objetos
+sólidos (suelo, paredes y cuerpos) o como parte de los sistemas de ubicación precisos.
+ 
+## Radio Transmisión
+Las ondas de radio frecuencia (RF) son fáciles de generar, pueden recorrer distancias largas y penetrar edificios con facilidad, de modo que son muy utilizados en la comunicación, tanto en interiores como en exteriores. Las ondas de radio también son **_omnidireccionales_**, lo cual significa que viajan en todas direcciones desde la fuente, por lo que el transmisor y el receptor no tienen que estar alineados físicamente.
+  
+### Pérdida de trayectoria
+Es la atenuación que le ocurre a las ondas de radio cuando estas se alejan de la fuente.
+
+A bajas frecuencias, las ondas de radio cruzan bien los obstáculos, pero produce perdida de trayectoria. A frecuencias altas las ondas de radio tienden a viajar en línea recta y rebotan en los obstáculos. 
+
+Es interesante comparar la atenuación de las ondas de radio con la de las señales en los medios guiados. Con la fibra, el cable coaxial y el par trenzado, la señal se reduce en la misma fracción por distancia de unidad. Este comportamiento indica que las ondas de radio pueden recorrer grandes distancias y, en consecuencia, la interferencia entre usuarios es un problema. Por esta razón, es común que los gobiernos regulen estrictamente el uso de los radiotransmisores.
+
+En las bandas **VLF** (Very Low Frecuency) , **LF** (Low Frecuency) y **MF** (Medium Frecuency) las ondas de radio siguen la curvatura de la Tierra. La difusión de radio AM utiliza la banda MF; las ondas de radio en estas bandas pasan por los edificios fácilmente, razón por la cual los radios portátiles funcionan en interiores. El principal problema al usar estas bandas para la comunicación de datos es su bajo ancho de banda.
+
+## Transmisión por microondas
+Por encima de los 100 MHz, las ondas viajan en línea recta y en consecuencia, se pueden enfocar en un haz estrecho. Al concentrar toda la energía en un pequeño haz por medio de una antena parabólica se obtiene una relación señal-ruido mucho más alta, pero las antenas transmisora y receptora deben estar alineadas entre sí con precisión. 
+
+La comunicación por microondas se utiliza tanto para la comunicación telefónica de larga distancia, los teléfonos móviles, la distribución de la televisión y otros usos, que ha provocado una escasez de espectro. Esta tecnología tiene varias ventajas clave respecto a la fibra. La principal es que no se necesita derecho de paso para tender los cables. Con sólo comprar un pequeño terreno cada 50 km y construir en él una torre de microondas, se puede pasar por alto el sistema telefónico en su totalidad. 
+
+## Las políticas del espectro electromagnético
+Para evitar el caos total, existen acuerdos nacionales e internacionales en cuanto a quién puede usar ciertas frecuencias. Como todos quieren una tasa más alta de transferencia de datos, todos quieren más espectro. Los gobiernos nacionales 
+asignan el espectro para la radio AM y FM, la televisión y los teléfonos móviles, así como para las compañías telefónicas, la policía, las comunicaciones marítimas, la navegación, el ejército, el gobierno y muchos otros usuarios competidores.
+
+
+
+
 
 
 
