@@ -43,8 +43,7 @@ sólidos (suelo, paredes y cuerpos) o como parte de los sistemas de ubicación p
 ## Radio Transmisión
 Las ondas de radio frecuencia (RF) son fáciles de generar, pueden recorrer distancias largas y penetrar edificios con facilidad, de modo que son muy utilizados en la comunicación, tanto en interiores como en exteriores. Las ondas de radio también son **_omnidireccionales_**, lo cual significa que viajan en todas direcciones desde la fuente, por lo que el transmisor y el receptor no tienen que estar alineados físicamente.
   
-### Pérdida de trayectoria
-Es la atenuación que le ocurre a las ondas de radio cuando estas se alejan de la fuente.
+**Pérdida de trayectoria**: Es la atenuación que le ocurre a las ondas de radio cuando estas se alejan de la fuente.
 
 A bajas frecuencias, las ondas de radio cruzan bien los obstáculos, pero produce perdida de trayectoria. A frecuencias altas las ondas de radio tienden a viajar en línea recta y rebotan en los obstáculos. 
 
@@ -61,6 +60,11 @@ La comunicación por microondas se utiliza tanto para la comunicación telefóni
 Para evitar el caos total, existen acuerdos nacionales e internacionales en cuanto a quién puede usar ciertas frecuencias. Como todos quieren una tasa más alta de transferencia de datos, todos quieren más espectro. Los gobiernos nacionales 
 asignan el espectro para la radio AM y FM, la televisión y los teléfonos móviles, así como para las compañías telefónicas, la policía, las comunicaciones marítimas, la navegación, el ejército, el gobierno y muchos otros usuarios competidores.
 
+A la hora de decidir que empresas podían usar que frecuencias en el pasado se usaban tres métodos, **_ concurso de méritos_**, **_sorteo_** y **_subasta_**. Una metodología distinta es  a la asignación de frecuencias es la de no asignarlas en lo absoluto. En vez de ello hay que dejar que todos transmitan a voluntad, pero que regulen la potencia utilizada de modo que las estaciones tengan un rango tan corto que no interfieran entre sí. En consecuencia, la mayoría de los gobiernos han separado ciertas bandas de frecuencia, llamadas bandas ISM (Industriales, Científicas, Médicas) para un uso sin necesidad de licencia.
+
+## Transmisión Infrarroja
+
+## Transmisión por ondas de luz
 
 
 
