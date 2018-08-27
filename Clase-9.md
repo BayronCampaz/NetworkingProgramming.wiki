@@ -16,6 +16,25 @@ Las fibras se pueden conectar de tres maneras distintas.
 Por lo general se utilizan dos tipos de luz para producir la señal: Los LED´s y Láseres semiconductores, las diferencias entre uno y otro se detallan en la siguiente tabla:
 ![](http://odont.info/facultad-de-ciencia-y-tecnologia-carrera-ingenieria-de-telecom/15603_html_3ed79eac.png)
 
-El extremo receptor de una fibra óptica consiste en un fotodiodo, el cual emite un pulso eléctrico
-cuando lo golpea la luz. El tiempo de respuesta de los fotodiodos, que convierten la señal óptica en eléctrica,
-limita la tasa de datos a cerca de 100 Gbps.
+El extremo receptor de una fibra óptica consiste en un fotodiodo, el cual emite un pulso eléctrico cuando lo golpea la luz. El tiempo de respuesta de los fotodiodos, que convierten la señal óptica en eléctrica, limita la tasa de datos a cerca de 100 Gbps.
+
+# Transmisión inalambrica
+## Espectro electromagnetico
+Cuando los electrones se mueven, crean ondas electromagnéticas que se pueden propagar por el espacio (incluso en el vacío) ademas, al conectar una antena del tamaño apropiado a un circuito eléctrico, las ondas electromagnéticas se
+pueden difundir de manera eficiente y un receptor las puede captar a cierta distancia. Toda la comunicación
+inalámbrica se basa en este principio. 
+## Frecuencia (f)
+Es el número de oscilaciones por segundo de una onda. Se mide en Hz.
+## Longitud de onda (λ)
+Es la distancia entre dos máximos (o mínimos) consecutivos. Se designa mediante la letra griega λ (lambda)
+
+### La relación fundamental entre f, λ y c (en el vacío) es λf = c
+
+## Bandas de frecuencia
+La mayoría de las transmisiones utilizan una banda de frecuencia relativamente estrecha. Concentran sus señales en esta banda estrecha para usar el espectro con eficiencia y obtienen tasas de datos razonables al transmitir con suficiente potencia. Pero en algunos casos se utiliza una banda ancha, con tres variaciones.
+
+* La primera se basa en el **espectro disperso con salto de frecuencia** en la cual el transmisor salta de frecuencia en frecuencia cientos de veces por segundo. Es popular en la comunicación militar, ya que hace a las transmisiones difíciles de detectar y casi imposibles de bloquear. Y un ejemplo de esta en el ámbito comercial es Bluetooth.
+
+
+
+
