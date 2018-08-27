@@ -33,7 +33,9 @@ Es la distancia entre dos máximos (o mínimos) consecutivos. Se designa mediant
 ## Bandas de frecuencia
 La mayoría de las transmisiones utilizan una banda de frecuencia relativamente estrecha. Concentran sus señales en esta banda estrecha para usar el espectro con eficiencia y obtienen tasas de datos razonables al transmitir con suficiente potencia. Pero en algunos casos se utiliza una banda ancha, con tres variaciones.
 
-* La primera se basa en el **espectro disperso con salto de frecuencia** en la cual el transmisor salta de frecuencia en frecuencia cientos de veces por segundo. Es popular en la comunicación militar, ya que hace a las transmisiones difíciles de detectar y casi imposibles de bloquear. Y un ejemplo de esta en el ámbito comercial es Bluetooth.
+* La primera se basa en el **_espectro disperso con salto de frecuencia_** en la cual el transmisor salta de frecuencia en frecuencia cientos de veces por segundo. Es popular en la comunicación militar, ya que hace a las transmisiones difíciles de detectar y casi imposibles de bloquear. Y un ejemplo de esta en el ámbito comercial es Bluetooth.
+
+* Por otro lado tenemos el **_espectro disperso de secuencia directa_**, la cual utiliza una secuencia de códigos para dispersar los datos sobre una banda de frecuencia ancha. Su uso comercial es muy popular como una forma espectralmente eficiente de permitir que múltiples señales compartan la misma banda de frecuencia. Estas señales pueden recibir distintos códigos, un método conocido como CDMA (Acceso Múltiple por División de Código) forma la base de las redes de **telefonía móvil 3G** y también se utiliza en sistemas **GPS** . Incluso con códigos distintos, el espectro disperso de secuencia directa (al igual que el espectro disperso de salto de frecuencia) puede tolerar la interferencia de banda estrecha y el desvanecimiento multitrayectoria, ya que sólo se pierde una fracción de la señal deseada. Se utiliza para desempeñar esta función en las redes LAN inalámbricas 802.11b anteriores.
 
 
 
