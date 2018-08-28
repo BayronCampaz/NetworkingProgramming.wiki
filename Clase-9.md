@@ -63,7 +63,8 @@ asignan el espectro para la radio AM y FM, la televisión y los teléfonos móvi
 A la hora de decidir que empresas podían usar que frecuencias en el pasado se usaban tres métodos, **_ concurso de méritos_** , **_sorteo_** y **_subasta_**. Una metodología distinta es  a la asignación de frecuencias es la de no asignarlas en lo absoluto. En vez de ello hay que dejar que todos transmitan a voluntad, pero que regulen la potencia utilizada de modo que las estaciones tengan un rango tan corto que no interfieran entre sí. En consecuencia, la mayoría de los gobiernos han separado ciertas bandas de frecuencia, llamadas bandas ISM (Industriales, Científicas, Médicas) para un uso sin necesidad de licencia.
 
 ## Transmisión Infrarroja
-
+Las ondas infrarrojas no guiadas se usan mucho para la comunicación de corto alcance. El control remoto
+de los televisores, grabadoras de video y estéreos utilizan comunicación infrarroja
 ## Transmisión por ondas de luz
 
 
