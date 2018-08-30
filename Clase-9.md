@@ -64,8 +64,9 @@ A la hora de decidir que empresas podían usar que frecuencias en el pasado se u
 
 ## Transmisión Infrarroja
 Las ondas infrarrojas no guiadas se usan mucho para la comunicación de corto alcance. El control remoto
-de los televisores, grabadoras de video y estéreos utilizan comunicación infrarroja
+de los televisores, grabadoras de vídeo y estéreos utilizan comunicación infrarroja, pero esta tienen un gran problema y es que: no atraviesan objetos sólidos.
 ## Transmisión por ondas de luz
+Una aplicación más moderna es conectar las redes LAN de dos edificios mediante láser montados en sus azoteas. La señalización óptica mediante láser es de naturaleza unidireccional, por lo que  cada extremo necesita su propio láser y su propio fotodetector.
 
 
 
