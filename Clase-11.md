@@ -1,2 +1,2 @@
 ## Grupos de hilos.
-Java proporciona la clase ThreadGroups para manejar grupos de hilos al tiempo.
+Java proporciona la clase ThreadGroup para manejar grupos de hilos simultáneamente, ademas de agruparlos por funciones.
