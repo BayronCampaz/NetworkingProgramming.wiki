@@ -41,3 +41,15 @@ muestra a continuación.
 de destino.
 3. Si se desconoce el puerto de destino, se recurre a la inundación y envía la trama por todos los
 puertos excepto el de origen
+
+## Puentes con árbol de expansión 
+
+Es un protocolo de red de nivel 2 del modelo OSI (capa de enlace de datos). Su función es la de gestionar la presencia de bucles en topologías de red debido a la existencia de enlaces redundantes (necesarios en muchos casos para garantizar la disponibilidad de las conexiones). El protocolo permite a los dispositivos de interconexión activar o desactivar automáticamente los enlaces de conexión, de forma que se garantice la eliminación de bucles. STP es transparente a las estaciones de usuario.
+
+Para construir el árbol de expansión, los puentes ejecutan un algoritmo distribuido. Cada puente difunde en forma periódica un mensaje de configuración a través de todos sus puertos hacia sus vecinos y procesa los mensajes que recibe de otros puentes, como veremos a continuación. Estos mensajes no se reenvían, ya que su propósito es construir el árbol y usarlo para los reenvíos.
+
+Los puentes primero tienen que escoger una conexión que sea la raíz del árbol de expansión. Para hacer esta elección, cada uno incluye un identificador basado en su dirección MAC en el mensaje de configuración, junto con el identificador del puente que creen que es la raíz. El fabricante instala las direcciones MAC, que tienen la garantía de ser únicas en todo el mundo, por lo cual son identificadores convenien-tes y únicos. Los puentes seleccionan la conexión con el menor identificador para que sea la raíz. Después de haber intercambiado suficientes mensajes para esparcir las noticias, todos los puentes se pondrán de acuerdo en cuál será la raíz.
+
+El algoritmo para construir el árbol de expansión fue inventado por Radia Perlman. 
+
+## Repetidores, hubs, puentes, switches, enrutadores y puertas de enlace (gateways)
