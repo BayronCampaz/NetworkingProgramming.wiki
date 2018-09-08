@@ -53,3 +53,6 @@ Los puentes primero tienen que escoger una conexión que sea la raíz del árbol
 El algoritmo para construir el árbol de expansión fue inventado por Radia Perlman. 
 
 ## Repetidores, hubs, puentes, switches, enrutadores y puertas de enlace (gateways)
+Enrutador ------Capa de red 
+Puente , Switch ----- Enlace de datos.
+Repetidor, Hub ----- Capa Fisica
