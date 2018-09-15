@@ -47,7 +47,7 @@ Es el es texto antes de encriptar
 Resultado del proceso de encriptacion
 
 ## Proceso de encriptacion
-![](https://ibb.co/j7ktUz)
+![](https://image.ibb.co/ey6NNK/encriptacion.png)
 
 ## Criptoanalisis
 Arte de quebrantar los sistemas de cifrado.
