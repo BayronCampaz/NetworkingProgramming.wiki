@@ -4,10 +4,10 @@ mensajes dirigidos a otros destinatarios.
 
 Los problemas de seguridad de las redes se pueden dividir en términos generales en cuatro áreas interrelacionadas:
 
-* _**Confidencialidad: **_también conocida como secrecía, consiste en mantener la información fuera del alcance de usuarios
+* _**Confidencialidad: **_ también conocida como secrecía, consiste en mantener la información fuera del alcance de usuarios
 no autorizados
 
-* _** Autentificacion:**_ se encarga de determinar con quién se está hablando antes de revelar información delicada o hacer un trato de negocios.
+* _**Autentificacion:**_ se encarga de determinar con quién se está hablando antes de revelar información delicada o hacer un trato de negocios.
 
 * _**No Repudio:**_ se encarga de las firmas.
 
@@ -60,3 +60,20 @@ Todos los algoritmos deben ser públicos; sólo las claves deben ser secretas.
 
 ## El factor del trabajo
 para descifrar el sistema mediante una búsqueda exhaustiva del espacio de clave crece exponencialmente con la longitud de la clave.
+
+### El secreto...
+radica en tener un algoritmo poderoso (pero público) y una clave larga.
+
+## Variaciones del criptoanalisis
+Solo texto cifrado: Cuando el criptoanalista cuenta con cierta cantidad de texto cifrado pero no tiene texto
+
+Texto plano conocido: Cuando el criptoanalista cuenta con texto cifrado y el texto plano correspondiente.
+
+Texto plano seleccionado: cuando el criptoanalista
+tiene la capacidad de encriptar piezas de texto plano de su propia elección, tenemos el problema del texto plano seleccionado.
+
+## Sistemas de cifrado por sustitución.
+cada letra o grupo de letras se reemplazan por otra letra o grupo de letras para disfrazarla. Uno de los sistemas de cifrado más viejos conocido es el sistema de cifrado de César, atribuido a Julio César. En este método, a se vuelve D, b se vuelve E, c se vuelve F, ... , y z se vuelve C.
+
+## el sistema de cifrado por sustitución monoalfabética
+Es el sistema general de sustitución de símbolo por símbolo, siendo la clave la cadena de 26 letras correspondiente al alfabeto completo.
