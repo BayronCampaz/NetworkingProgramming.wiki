@@ -26,3 +26,37 @@ los paquetes malos. La seguridad de IP también funciona en esta capa.
 proceso a proceso
 
 * **La capa de aplicación** maneja la autentificacion de usuarios y el no repudio
+
+# Criptografia
+La palabra criptografía viene del griego y significa “escritura secreta”.
+
+## Sistema de cifrado
+Es una transformación carácter por carácter o bit por bit, sin importar la estructura lingüística del
+mensaje.
+
+## Sistema de código
+Transforma una palabra con otra palabra o símbolo. (ya no se utiliza)
+
+## Introducción a la criptografia
+Históricamente, cuatro grupos han utilizado y contribuido al arte de la criptografía: los militares, el cuerpo diplomático, los redactores de los periódicos y los amantes. De éstos, la milicia ha tenido el papel más importante y ha moldeado el campo a través de los siglos.
+
+## Texto plano
+Es el es texto antes de encriptar
+
+## Texto cifrado
+Resultado del proceso de encriptacion
+
+## Proceso de encriptacion
+![](https://ibb.co/j7ktUz)
+
+## Criptoanalisis
+Arte de quebrantar los sistemas de cifrado.
+
+## Notaciones
+A menudo resulta útil tener una notación para relacionar el texto plano, el texto cifrado y las claves. Utilizaremos C = EK(P) para indicar que la encriptación del texto plano P mediante el uso de la clave K produce el texto cifrado C. Del mismo modo, P = DK(C ) representa la desencriptación de C para obtener el texto plano una vez más. Por lo tanto, DK(EK(P)) = P
+
+## Principio de Kerckhoff
+Todos los algoritmos deben ser públicos; sólo las claves deben ser secretas.
+
+## El factor del trabajo
+para descifrar el sistema mediante una búsqueda exhaustiva del espacio de clave crece exponencialmente con la longitud de la clave.
