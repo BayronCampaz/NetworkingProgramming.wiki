@@ -139,3 +139,5 @@ Ademas de los dominios de paises
 
 ## Cluster de servidores
 Conjunto de servidores con propia dirección IP asociados a un mismo nombre DNS.
+
+
