@@ -77,3 +77,7 @@ cada letra o grupo de letras se reemplazan por otra letra o grupo de letras para
 
 ## el sistema de cifrado por sustitución monoalfabética
 Es el sistema general de sustitución de símbolo por símbolo, siendo la clave la cadena de 26 letras correspondiente al alfabeto completo.
+
+## IPsec
+
+IPsec (abreviatura de Internet Protocol security) es un conjunto de protocolos cuya función es asegurar las comunicaciones sobre el Protocolo de Internet (IP) autenticando y/o cifrando cada paquete IP en un flujo de datos. IPsec también incluye protocolos para el establecimiento de claves de cifrado.
