@@ -1,0 +1,2 @@
+## Capa de red
+En la capa de red, la Internet puede verse como un conjunto de redes, o Sistemas Autónomos (AS) interconectados. No hay una estructura real, pero existen varias redes troncales **(backbones)** principales
