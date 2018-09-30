@@ -7,3 +7,4 @@ del inglés Internet Protocol)
 
 ## Protocolo IP version 4
 Un datagrama IPv4 consiste en dos partes: el **encabezado** y el **cuerpo** o carga útil. El **encabezado** tiene una parte fija de 20 bytes y una parte opcional de longitud variable.
+![](https://i.imgur.com/6plEyQb.png)
