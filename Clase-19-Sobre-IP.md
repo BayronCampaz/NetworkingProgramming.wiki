@@ -29,3 +29,21 @@ El primero es un bit sin uso. El siguiente esta relacionado con la fragmentacion
 
 ### Desplazamiento del fragmento
 indica a qué parte del paquete actual pertenece este fragmento. Todos los fragmentos excepto el último del datagrama deben ser un múltiplo de 8 bytes, que es la unidad de fragmentos elemental.
+
+### TtL (Tiempo de vida)
+Es un contador que se utiliza para limitar el tiempo de vida de un paquete.
+
+### Protocolo
+El campo Protocolo le indica a cuál proceso de transporte debe entregar el paquete. TCP es una posibilidad, pero también están UDP y otros más.
+
+### Suma de verificación del encabezado
+Es útil para detectar errores mientras el paquete viaja por la red Se recalcula cada vez que algún nodo cambia alguno de sus campos (por ejemplo, el Tiempo de Vida).
+
+### Dirección de origen
+Indica la dirección IP de las interfaces de red de la fuente.
+
+### Dirección de destino
+Indica la dirección IP de las interfaces de red del destino.
+
+### Opciones
+se diseñó para proporcionar un recurso que permitiera que las versiones subsiguientes del protocolo incluyeran información que no estuviera presente en el diseño original, para que los experimentadores puedan probar ideas nuevas y evitar la asignación de bits de encabezado a la información que se necesite muy poco.
