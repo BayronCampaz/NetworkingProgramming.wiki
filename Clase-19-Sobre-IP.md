@@ -8,3 +8,24 @@ del inglés Internet Protocol)
 ## Protocolo IP version 4
 Un datagrama IPv4 consiste en dos partes: el **encabezado** y el **cuerpo** o carga útil. El **encabezado** tiene una parte fija de 20 bytes y una parte opcional de longitud variable.
 ![](https://i.imgur.com/6plEyQb.png)
+
+### Versión
+El campo Versión lleva el registro de la versión del protocolo al que pertenece el datagrama.  (0100) o (0110).
+
+### IHL
+Indica la longitud del encabezado en palabras es decir indica el tamaño de cabecera.
+
+### Servicio diferenciado
+Se usa para distinguir entre las diferentes clases de servicios.
+
+### Longitud Total
+Es el tamaño total, en octetos del datagrama, incluyendo tamaño de cabecera y el de los datos.
+
+### Identificación
+Es necesario para que el host de destino determine a qué paquete pertenece un fragmento recién llegado.
+
+### Tres bits
+El primero es un bit sin uso. El siguiente esta relacionado con la fragmentacion, el bit DF (Don't Fragment) Y finalmente el bit MF (More Fragment).
+
+### Desplazamiento del fragmento
+indica a qué parte del paquete actual pertenece este fragmento. Todos los fragmentos excepto el último del datagrama deben ser un múltiplo de 8 bytes, que es la unidad de fragmentos elemental.
