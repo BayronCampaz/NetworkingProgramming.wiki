@@ -46,4 +46,14 @@ Indica la dirección IP de las interfaces de red de la fuente.
 Indica la dirección IP de las interfaces de red del destino.
 
 ### Opciones
-se diseñó para proporcionar un recurso que permitiera que las versiones subsiguientes del protocolo incluyeran información que no estuviera presente en el diseño original, para que los experimentadores puedan probar ideas nuevas y evitar la asignación de bits de encabezado a la información que se necesite muy poco.
+Se diseñó para proporcionar un recurso que permitiera que las versiones subsiguientes del protocolo incluyeran información que no estuviera presente en el diseño original, para que los experimentadores puedan probar ideas nuevas y evitar la asignación de bits de encabezado a la información que se necesite muy poco.
+
+### Sobre Direcciones IP.
+Es importante tener en cuenta que una dirección IP en realidad no se refiere a un host, sino a una interfaz de red, por lo que si un host está en dos redes, debe tener dos direcciones IP. Sin embargo, en la práctica la mayoría de los hosts están en una red y, por ende, tienen una dirección IP. En contraste, los enrutadores tienen varias interfaces y, por lo tanto, múltiples direcciones IP.
+
+### Prefijo
+A diferencia de las direcciones Ethernet, las direcciones IP son jerárquicas. A una red le corresponde un bloque de espacio de direcciones IP, este bloque se llama prefijo.
+
+Las direcciones IP se escriben en notación decimal con puntos. En este formato, cada uno de los 4 bytes se escribe en decimal, de 0 a 255. Por ejemplo, la dirección hexadecimal 80D00297 de 32 bits se escribe como 128.208.2.151.En nuestro ejemplo, si el prefijo contiene 28 direccciones y, por lo tanto, deja 24 bits para la porción de red, se escribe como 128.208.0.0/24. ”. La
+longitud del prefijo corresponde a una máscara binaria de 1s en la porción de red. Cuando se escribe de esta forma, se denomina máscara de subred
+
