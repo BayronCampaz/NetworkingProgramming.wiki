@@ -95,3 +95,54 @@ Una cuarta área en la que IPv6 representa un gran avance es la seguridad.
 
 ### Encabezado IPv6
 ![](https://docs.oracle.com/cd/E19957-01/820-2981/images/HeaderFormat.gif)
+
+### Versión
+Número de versión de 4 bits del protocolo de Internet = 6.
+
+### Clase de tráfico
+Campo de clase de tráfico de 8 bits.
+
+### Etiqueta de flujo 
+Campo de 20 bits.
+
+### Tamaño de carga útil 
+Entero sin signo de 16 bits, que representa el resto del paquete que sigue al encabezado de IPv6, en octetos.
+
+### Encabezado siguiente
+Selector de 8 bits. Identifica el tipo de encabezado que va inmediatamente después del encabezado de IPv6. Emplea los mismos valores que el campo de protocolo IPv4.
+
+### Límite de salto
+Entero sin signo de 8 bits. Disminuye en uno cada nodo que reenvía el paquete. El paquete se desecha si el límite de salto se reduce a cero.
+
+### Dirección de origen
+128 bits. Dirección del remitente inicial del paquete.
+
+### Dirección de destino: 128 bits. Dirección del destinatario previsto del paquete. El destinatario previsto no es necesariamente el destinatario si existe un encabezado de enrutamiento opcional.
+
+Se ha desarrollado una nueva notación para escribir direcciones de 16 bytes, las cuales se escriben como ocho grupos de cuatro dígitos hexadecimales, separando los grupos por dos puntos, como el siguiente ejemplo:
+
+8000:0000:0000:0000:0123:4567:89AB:CDEF
+
+Ya que muchas direcciones tendrán muchos ceros en ellas, se han autorizado tres optimizaciones. Primero, se pueden omitir los ceros a la izquierda dentro de un grupo, por lo que es posible escribir 0123 como 123. Segundo, se pueden reemplazar uno o más grupos de 16 bits cero por un par de signos de dos puntos. Por lo tanto, la dirección anterior se vuelve ahora
+
+8000::123:4567:89AB:CDEF
+
+Por último, las direcciones IPv4 se pueden escribir como un par de signos de dos puntos y un número decimal anterior separado por puntos, por ejemplo:
+
+::192.31.20.46
+
+### Extensión de encabezado
+Estos encabezados se pueden usar para proporcionar información adicional, pero codificada de una manera eficiente. 
+
+# Protocolos de control en Internet
+Además el IP que se utiliza para la transferencia de datos, Internet tiene varios protocolos de control
+complementarios que se utilizan en la capa de red, como ICMP, ARP y DHCP
+
+## ICMP: Protocolo de Mensajes de Control en Internet
+El 'Protocolo de Mensajes de Control de Internet' o ICMP (por sus siglas en inglés de Internet Control Message Protocol) es el sub protocolo de control y notificación de errores del Protocolo de Internet (IP). Como tal, se usa para enviar mensajes de error, indicando por ejemplo que un router o host no puede ser localizado. También puede ser utilizado para transmitir mensajes ICMP Query.
+
+## ARP: Protocolo de Resolución de Direcciones
+El protocolo de resolución de direcciones (ARP, del inglés Address Resolution Protocol) es un protocolo de comunicaciones de la capa de enlace, responsable de encontrar la dirección de hardware (Ethernet MAC) que corresponde a una determinada dirección IP. Para ello se envía un paquete (ARP request) a la dirección de difusión de la red (broadcast, MAC = FF FF FF FF FF FF) que contiene la dirección IP por la que se pregunta, y se espera a que esa máquina (u otra) responda (ARP reply) con la dirección Ethernet que le corresponde.
+
+## DHCP: el Protocolo de Configuración Dinámica de Host
+El protocolo de configuración dinámica de host (en inglés: Dynamic Host Configuration Protocol, también conocido por sus siglas de DHCP) es un protocolo de red de tipo cliente/servidor mediante el cual un servidor DHCP asigna dinámicamente una dirección IP y otros parámetros de configuración de red a cada dispositivo en una red para que puedan comunicarse con otras redes IP.
