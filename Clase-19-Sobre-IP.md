@@ -117,7 +117,8 @@ Entero sin signo de 8 bits. Disminuye en uno cada nodo que reenvía el paquete. 
 ### Dirección de origen
 128 bits. Dirección del remitente inicial del paquete.
 
-### Dirección de destino: 128 bits. Dirección del destinatario previsto del paquete. El destinatario previsto no es necesariamente el destinatario si existe un encabezado de enrutamiento opcional.
+### Dirección de destino: 128 bits. 
+Dirección del destinatario previsto del paquete. El destinatario previsto no es necesariamente el destinatario si existe un encabezado de enrutamiento opcional.
 
 Se ha desarrollado una nueva notación para escribir direcciones de 16 bytes, las cuales se escriben como ocho grupos de cuatro dígitos hexadecimales, separando los grupos por dos puntos, como el siguiente ejemplo:
 
