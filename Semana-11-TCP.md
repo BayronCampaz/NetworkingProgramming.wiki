@@ -20,4 +20,46 @@ Consiste en un encabezado fijo de 20 bytes (más una parte opcional), seguido de
 Cada segmento debe caber en la MTU (Maximum Transfer Unit) en el emisor y el receptor, de modo que se pueda enviar y recibir en un solo paquete sin fragmentar.
 ### Protocolo basico
 El protocolo básico que utilizan las entidades TCP es el protocolo de ventana deslizante con untamaño dinámico de ventana. Cuando un emisor transmite un segmento, también inicia un temporizador. Cuando llega el segmento al destino, la entidad TCP receptora devuelve un segmento (con datos si existen,de otro modo sin ellos) que contiene un número de confirmación de recepción igual al siguiente número de secuencia que espera recibir, junto con el tamaño de la ventana remanente. Si el temporizador del emisor expira antes de recibir la confirmación de recepción, el emisor transmite de nuevo el segmento
+
+## El encabezado del segmento TCP
+![](https://lordratita.files.wordpress.com/2012/06/5.jpg)
+### Puerto origen (16 bits).  
+Identifica el puerto emisor.
+### Puerto destino (16 bits).
+Identifica el puerto receptor.
+### Número de secuencia (32 bits).
+Identifica el byte del flujo de datos enviado por el emisor TCP al receptor TCP que representa el primer byte de datos del segmento.
+### Número de confirmación de recepción (32 bits).
+Contiene el valor del siguiente número de secuencia que el emisor del segmento espera recibir.
+### Longitud de cabecera (4 bits).
+Especifica el tamaño de la cabecera en palabras de 32 bits.
+
+### NS (1 bit)
+ECN-nonce concealment protection. Para proteger frente a paquetes accidentales o maliciosos que se aprovechan del control de congestión para ganar ancho de banda de la red.
+### CWR (1bit)
+Congestion Window Reduced. El flag se activa por el host emisor para indicar que ha recibido un segmento ### TCP con el flag ECE activado y ha respondido con el mecanismo de control de congestión.
+### ECE (1 bit)
+Para dar indicaciones sobre congestión.
+### URG (1 bit)
+Indica que el campo del puntero urgente es válido.
+### ACK (1 bit)
+Indica que el campo de asentimiento es válido. Todos los paquetes enviados después del paquete SYN inicial deben tener activo este flag.
+### PSH (1 bit)
+Push. El receptor debe pasar los datos a la aplicación tan pronto como sea posible, no teniendo que esperar a recibir más datos.
+### RST (1 bit)
+Reset. Reinicia la conexión, cuando falla un intento de conexión, o al rechazar paquetes no validos.
+### SYN (1 bit)
+Synchronice. Sincroniza los números de secuencia para iniciar la conexión.
+### FIN (1 bit)
+Para que el emisor (del paquete) solicite la liberación de la conexión.
+###Tamaño de ventana o ventana de recepción (16 bits)
+Tamaño de la ventana de recepción que especifica el número máximo de bytes que pueden ser metidos en el buffer de recepción o dicho de otro modo, el número máximo de bytes pendientes de asentimiento. Es un sistema de control de flujo.
+### Suma de verificación (16 bits)
+Checksum utilizado para la comprobación de errores tanto en la cabecera como en los datos.
+### Puntero urgente (16 bits)
+Cantidad de bytes desde el número de secuencia que indica el lugar donde acaban los datos urgentes.
+### Opciones
+Para poder añadir características no cubiertas por la cabecera fija.
+### Relleno
+Se utiliza para asegurarse que la cabecera acaba con un tamaño múltiplo de 32 bits.
  
