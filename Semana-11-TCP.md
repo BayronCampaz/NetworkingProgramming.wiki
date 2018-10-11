@@ -62,4 +62,15 @@ Cantidad de bytes desde el número de secuencia que indica el lugar donde acaban
 Para poder añadir características no cubiertas por la cabecera fija.
 ### Relleno
 Se utiliza para asegurarse que la cabecera acaba con un tamaño múltiplo de 32 bits.
+
+## Establecimiento conexión TCP
+SERVIDOR ==> espera en forma pasiva (LISTEN y ACCEPT).
+CLIENTE ==> (CONNECT) especifica la dirección y el puerto con el que se desea conectar, el tamaño máximo de segmento TCP que está dispuesto a aceptar y de manera opcional algunos datos de usuario (por ejemplo, una contraseña). La primitiva CONNECT envía un segmento TCP con el bit SYN encendido y el bit ACK apagado, y espera una respuesta.
+
+Cuando este segmento llega al destino, la entidad TCP de ahí revisa si hay un proceso que haya ejecutado una primitiva LISTEN en el puerto que se indica en el campo Puerto de destino. Si no lo hay, envía una respuesta con el bit RST encendido para rechazar la conexión.
+
+Si algún proceso está escuchando en el puerto, ese proceso recibe el segmento TCP entrante y puede entonces aceptar o rechazar la conexión. Si la acepta, se devuelve un segmento de confirmación de recepción. La secuencia de segmentos TCP enviados en el caso normal se muestra en la figura 6-37(a). Observe que un segmento SYN consume 1 byte de espacio de secuencia, por lo que se puede reconocer sin ambigüedades.
+
+## Liberación de una conexión TCP
+
  
