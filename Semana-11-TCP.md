@@ -64,6 +64,7 @@ Para poder añadir características no cubiertas por la cabecera fija.
 Se utiliza para asegurarse que la cabecera acaba con un tamaño múltiplo de 32 bits.
 
 ## Establecimiento conexión TCP
+En TCP las conexiones se establecen mediante el acuerdo de tres vías.
 SERVIDOR ==> espera en forma pasiva (LISTEN y ACCEPT).
 CLIENTE ==> (CONNECT) especifica la dirección y el puerto con el que se desea conectar, el tamaño máximo de segmento TCP que está dispuesto a aceptar y de manera opcional algunos datos de usuario (por ejemplo, una contraseña). La primitiva CONNECT envía un segmento TCP con el bit SYN encendido y el bit ACK apagado, y espera una respuesta.
 
@@ -71,6 +72,20 @@ Cuando este segmento llega al destino, la entidad TCP de ahí revisa si hay un p
 
 Si algún proceso está escuchando en el puerto, ese proceso recibe el segmento TCP entrante y puede entonces aceptar o rechazar la conexión. Si la acepta, se devuelve un segmento de confirmación de recepción. La secuencia de segmentos TCP enviados en el caso normal se muestra en la figura 6-37(a). Observe que un segmento SYN consume 1 byte de espacio de secuencia, por lo que se puede reconocer sin ambigüedades.
 
+
+La primitiva CONNECT envía un segmento TCP con el bit SYN encendido y el bit ACK apagado, y espera una respuesta.
+
+### Vulnerabilidad
+Sin embargo, una vulnerabilidad al implementar el acuerdo de tres vías es que el proceso de escucha debe recordar su número de secuencia tan pronto como responde con su propio segmento SYN. Esto significa que un emisor malicioso puede ocupar los recursos en un host si envía un flujo continuo de segmentos SYN y nunca les da seguimiento para completar la conexión. A este ataque se le conoce como **inundación SYN** y logró inutilizar varios servidores web en la década de 1990.
+
+Una manera de defenderse contra este ataque es mediante el uso de la técnica **SYN cookies**. En vez de recordar el número de secuencia, un host selecciona un número de secuencia generado en forma criptográfica, lo coloca en el segmento de salida y se olvida de él. Si se completa el acuerdo de tres vías, este número de secuencia (más 1) se devolverá al host. Así, para regenerar el número de secuencia correcto hay que ejecutar la misma función criptográfica, siempre y cuando se conozcan las entradas para esa función; por ejemplo, la dirección IP y puerto del otro host, además de un secreto local.
+
 ## Liberación de una conexión TCP
+Cada conexión simplex se libera de manera independiente de su igual. Para liberar una conexión, cualquiera de las partes puede enviar un segmento TCP con el bit FIN establecido, lo que significa que no tiene más datos por transmitir. Al confirmarse la recepción de FIN, se apaga ese sentido para que no se transmitan nuevos datos. Sin embargo, lo datos
+pueden seguir fluyendo de manera indefinida por el otro sentido. Cuando se apagan ambos sentidos, se libera la conexión.
+
+## Modelado de administración de conexiones TCP
+Los pasos requeridos para establecer y liberar conexiones se pueden representar en una máquina de estados finitos con los 11 estados que se listan en la figura. En cada estado son legales ciertos eventos. Al ocurrir un evento legal, debe emprenderse alguna acción. Si ocurre algún otro evento, se reporta un error.
+
 
  
